@@ -1094,4 +1094,5 @@ document.getElementById('btn-search-history').addEventListener('click', () => {
 
   loadHistory(dni);
 
+
 });
